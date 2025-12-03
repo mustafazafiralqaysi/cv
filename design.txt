@@ -1,0 +1,25 @@
+Mustafa Zafir
+Front-End Web Developer
+Graphic Designer
+
+Contact:
+    mustafazafiralqaysi@proton.me
+    +963 937-206-791
+    Jaramana, Rif Dimashq
+    github.com/mustafazafiralqaysi
+
+Languages:
+    English
+
+Education:
+    Nothing yet
+
+Experiance:
+    1 year of Front-End Web Development at home
+    2 months of Graphic Design at home
+
+Skills:
+    JavaScript
+    React
+    Tailwind
+    Figma
